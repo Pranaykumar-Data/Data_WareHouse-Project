@@ -1,67 +1,69 @@
 
 # Data Warehouse and Analytics Project
 
-Welcome to the **Data Warehouse and Analytics Project** repository!
+## 📌 Project Overview
 
-This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights.
+This repository contains my hands-on implementation of a **Data Warehouse and Analytics Project** using SQL Server.
 
-Designed as a portfolio project, it highlights industry best practices in data engineering and analytics.
+The main goal of this project is to understand how raw business data can be collected, cleaned, transformed, and organized into a structured data warehouse. I will also use SQL to analyze the processed data and generate meaningful business insights.
+
+Through this project, I aim to gain practical experience in data engineering concepts and understand how data warehousing solutions are developed in real-world environments.
 
 ## 📋 Project Requirements
 
-### 🏗️ Building the Data Warehouse (Data Engineering)
+### 🏗️ 1. Data Warehousing (Data Engineering)
 
-#### Objective
+#### 🎯 Objective
 
-Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
+Build a centralized data warehouse using SQL Server by integrating sales-related information from multiple source systems. The warehouse will provide structured and reliable data for analytical purposes and business reporting.
 
-#### Specifications
+#### ⚙️ Key Requirements
 
-- **Data Sources:** Import data from two source systems (ERP and CRM) provided as CSV files.
-- **Data Quality:** Cleanse and resolve data quality issues prior to analysis.
-- **Integration:** Combine both sources into a single, user-friendly data model designed for analytical queries.
-- **Scope:** Focus on the latest dataset only; historization of data is not required.
-- **Documentation:** Provide clear documentation of the data model to support both business stakeholders and analytics teams.
-
----
-
-### 📊 BI: Analytics & Reporting (Data Analysis)
-
-#### Objective
-
-Develop SQL-based analytics to deliver detailed insights into:
-
-- **Customer Behavior**
-- **Product Performance**
-- **Sales Trends**
-
-These insights empower stakeholders with key business metrics, enabling strategic decision-making.
+- **Data Extraction:** Collect data from two different source systems (ERP and CRM) available in CSV format.
+- **Data Cleaning:** Identify and handle missing values, inconsistencies, duplicates, and other data quality issues.
+- **Data Integration:** Combine the cleaned data from both systems into a unified data model.
+- **Data Scope:** Work with the latest available dataset without implementing historical data tracking.
+- **Documentation:** Document the data warehouse structure and data model to make it easier for developers, analysts, and business users to understand.
 
 ---
 
-## 🛠️ Technologies Used
+### 📊 2. Data Analytics & Reporting (BI)
 
-- SQL Server
-- SQL
-- CSV Files
-- Git & GitHub
+#### 🎯 Objective
+
+Perform SQL-based analysis on the integrated data to explore business performance and discover useful insights.
+
+#### 🔍 Analysis Areas
+
+- **Customer Analysis:** Understand customer behavior, purchasing patterns, and customer-related metrics.
+- **Product Analysis:** Evaluate product performance and identify important product-related trends.
+- **Sales Analysis:** Explore sales performance, revenue patterns, and trends over time.
+
+The analysis will help transform the stored data into meaningful information that can support business understanding and better decision-making.
+
+---
+
+## 🛠️ Technologies & Tools
+
+- **Database:** Microsoft SQL Server
+- **Query Language:** SQL
+- **Data Sources:** CSV Files
+- **Version Control:** Git & GitHub
 
 ---
 
 ## 🛡️ License
 
-[MIT License](https://github.com/DataWithBaraa/sql-data-warehouse-project/blob/main/LICENSE).
-
-Use it, modify it, and share it with attribution.
+This project is licensed under the [MIT License](https://github.com/DataWithBaraa/sql-data-warehouse-project/blob/main/LICENSE).
 
 ---
 
 ## 🌟 About Me
 
-Hi, I'm an aspiring **Data Engineer** passionate about building data-driven solutions and transforming raw data into meaningful insights.
+I am an aspiring **Data Engineer** with a strong interest in data management, data processing, and building efficient data solutions.
 
-I'm currently developing my skills in **SQL, Python, Data Warehousing, ETL Pipelines, and Data Analytics** through hands-on projects and continuous learning.
+Currently, I am learning and improving my skills in SQL, Python, Data Warehousing, ETL processes, and Data Analytics through continuous learning and practical project development.
 
-This project is part of my journey toward becoming a professional Data Engineer, where I focus on applying industry best practices, improving my technical knowledge, and solving real-world data challenges.
+This project represents one of the steps in my journey toward becoming a professional Data Engineer. My focus is on gaining hands-on experience, understanding real-world data engineering workflows, and building projects that demonstrate my technical abilities.
 
-**Learning, building, and growing — one data project at a time.**
+**Every project is an opportunity to learn, improve, and move one step closer to my goal.**
